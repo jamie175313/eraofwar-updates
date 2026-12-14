@@ -1,0 +1,3 @@
+NEWS|14 Dec|Welcome to the Era of War open world
+UPDATE|14 Dec|New launcher with automatic updates
+INFO|14 Dec|Pick your realm on the game login screen
