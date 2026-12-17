@@ -1,1 +1,1 @@
-latest=66
+latest=67
