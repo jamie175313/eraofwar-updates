@@ -1,1 +1,1 @@
-latest=71
+latest=72
