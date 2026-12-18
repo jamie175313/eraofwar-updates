@@ -1,1 +1,1 @@
-latest=94
+latest=95
