@@ -1,1 +1,1 @@
-latest=123
+latest=124
